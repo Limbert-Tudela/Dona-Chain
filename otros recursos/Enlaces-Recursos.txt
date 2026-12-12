@@ -1,9 +1,11 @@
 ENLACE A ASANA 
 https://app.asana.com/1/1190875799539250/project/1219797747559980/timeline/1219797973261103
 
-ENLACE A JIRa
-https://unifranz-teamhvxw3ri5.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?atlOrigin=eyJpIjoiZjgw
-YTk0M2YxZDc5NGZlMjhmZmQ3ZDY5MDliMzM3MzciLCJwIjoiaiJ9
+ENLACE A JIRA
+https://unifranz-team-hvxw3ri5.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiNGZjZTIwYmQzNmMyNGZkOGFkODI3NWVlYWFlMmM2MmUiLCJwIjoiaiJ9
 
 ENLACE A GITHUB
 https://github.com/Limbert-Tudela/DONA-CHAINA
+
+ENLACE VIDEO DRIVE
+https://drive.google.com/file/d/1bHGctI1ZYRp5EbSaNkP79Po15swk0KGc/view?usp=sharing
